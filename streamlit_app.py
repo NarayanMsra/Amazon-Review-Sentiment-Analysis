@@ -10,7 +10,7 @@ st.set_page_config(
 )
 
 # Flask API URL
-API_URL = "http://127.0.0.1:5001/predict"
+API_URL = "https://amazon-review-sentiment-analysis-am23.onrender.com/predict" # Change the URL link from deploy which we get from render.
 
 # Application title
 st.title("🛒 Product Review Sentiment Analyzer")

@@ -1,6 +1,9 @@
 # 🛒 Amazon Product Review Sentiment Analysis
 
 A Machine Learning web application that analyzes Amazon product reviews and predicts whether a review expresses **Positive** or **Negative** sentiment.
+The aim of the project is to analyze sentiment from Amazon reviews sourced from UCI Machine Learning Repository.
+
+Dataset Link: [UCI Data](https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences)
 
 ## Live Demo
 
@@ -80,6 +83,13 @@ streamlit run streamlit_app.py
 ## Project Goal
 
 The goal of this project is to demonstrate how machine learning can be used to understand customer feedback and automate sentiment classification into Positive and Negative.
+
+## Outcomes of this project:
+
+- Machine Learning models like Naive Bayes and Logistic Regression was trained on the dataset.
+- Flask framework was used as the backend and Streamlit was used for the frontend.
+- The backend was deployed on ([render.com](https://render.com/)) and frontend was deployed on ([streamlit.io](https://streamlit.io/playground))
+- Logistic Regression model achieved about 80% accuracy on training.
 
 ## Images
 

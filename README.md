@@ -80,3 +80,4 @@ streamlit run streamlit_app.py
 ## Project Goal
 
 The goal of this project is to demonstrate how machine learning can be used to understand customer feedback and automate sentiment classification into Positive and Negative.
+

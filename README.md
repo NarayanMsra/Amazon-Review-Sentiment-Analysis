@@ -81,3 +81,12 @@ streamlit run streamlit_app.py
 
 The goal of this project is to demonstrate how machine learning can be used to understand customer feedback and automate sentiment classification into Positive and Negative.
 
+## Images
+
+### Positive Review
+<img width="823" height="586" alt="Positive_review" src="https://github.com/user-attachments/assets/bc56ba6d-d561-4d4e-a1c6-40f82675c049" />
+
+
+### Negative Review
+<img width="773" height="580" alt="Negative_review" src="https://github.com/user-attachments/assets/6c8321fe-7174-4049-88a6-0b511f02bf56" />
+
